@@ -201,13 +201,13 @@ We have been given a list of candidate usernames and passwords to solve this lab
 
 First after we try a random combination of username and password, we find that the website says "Incorrect username" which means we can do some username enumeration using the candidate usernames list using the intruder tool in burpsuite
 
-![Alt Text](1.png)
+![Burp Intruder: username enumeration](images/auth-lab1-username-enumeration.png)
 
 We find that the user "ec2-user" is giving a different response link, and after checking the response we see that this time it says "Incorrect password"
 We conclude that the correct username is "ec2-user"
 Now we will try the same thing but this time we use "ec2-user"  for the username and bruteforce the password
 
-![3.png](/home/kali/Documents/GitHub/Cybersecurity/PortSwigger/2.png)
+![Burp Intruder: password brute force, one 302 for soccer](images/auth-lab1-password-bruteforce.png)
 
 We find that a lot of passwords give a different length, but only 1 of them gives a 302 response which is the "soccer", which has to be a redirect to the logged in account
 

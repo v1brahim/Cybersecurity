@@ -3,12 +3,30 @@
 My personal cheat sheets from CTF practice and the PortSwigger Web Security Academy.
 I use them as a quick reference during labs. For legal labs, CTFs and systems you are allowed to test only.
 
-| File | What it covers |
-|---|---|
-| [`active_directory.md`](active_directory.md) | AD enumeration (whoami, ldapsearch, rpcclient, crackmapexec), Kerberoasting |
-| [`tools_syntax.md`](tools_syntax.md) | Recon and web tools: nmap, masscan, ffuf, gobuster, nikto, sqlmap, hydra, hash cracking |
-| [`Common.md`](Common.md) | Short offensive-security cheat sheet: scanning, web enumeration, privilege escalation |
-| [`bash_automation.md`](bash_automation.md) | Bash loops for wordlists, a simple port-scan loop, parallel requests with xargs, grep over files |
-| [`File_Exploration.md`](File_Exploration.md) | File inspection, archives, binwalk, steganography tools |
-| [`forensics.md`](forensics.md), [`privesc.md`](privesc.md), [`post_exploitation.md`](post_exploitation.md), [`web_attacks.md`](web_attacks.md), [`misc_techniques.md`](misc_techniques.md) | Short notes, still growing |
-| [`PortSwigger/server_side_vulnerabilities.md`](PortSwigger/server_side_vulnerabilities.md) | My solutions to the 14 labs of the "Server-side vulnerabilities" path: path traversal, access control, authentication, SSRF, file upload, OS command injection, SQL injection |
+## PortSwigger Web Security Academy
+- [`portswigger/server-side-vulnerabilities.md`](portswigger/server-side-vulnerabilities.md): my notes on the 14 labs of the "Server-side vulnerabilities" path: path traversal, access control, authentication, SSRF, file upload, OS command injection, SQL injection. Screenshots in [`portswigger/images/`](portswigger/images/).
+
+## Active Directory
+- [`active-directory/active-directory.md`](active-directory/active-directory.md): AD enumeration (whoami, ldapsearch, rpcclient, crackmapexec), Kerberoasting.
+
+## Web
+- [`web/web-attacks.md`](web/web-attacks.md): XSS, LFI, SSTI (Jinja2), JWT, SSRF, IDOR.
+
+## Privilege escalation
+- [`privilege-escalation/privilege-escalation.md`](privilege-escalation/privilege-escalation.md): Linux (sudo, SUID, capabilities, cron, PATH hijacking, kernel) and Windows (privileges, AlwaysInstallElevated).
+
+## Post-exploitation
+- [`post-exploitation/post-exploitation.md`](post-exploitation/post-exploitation.md): shell upgrades, file transfers, backgrounding shells.
+
+## Forensics
+- [`forensics/forensics.md`](forensics/forensics.md): binwalk, foremost, exiftool, steganography, Volatility.
+- [`forensics/file-exploration.md`](forensics/file-exploration.md): file inspection, archives, binwalk, steganography tools.
+
+## Tools
+- [`tools/tools-syntax.md`](tools/tools-syntax.md): nmap, masscan, ffuf, gobuster, nikto, sqlmap, hydra, hash cracking.
+- [`tools/offensive-quick-reference.md`](tools/offensive-quick-reference.md): short version: scanning, web enumeration, privilege escalation.
+- [`tools/bash-automation.md`](tools/bash-automation.md): wordlist loops, a simple port-scan loop, parallel requests with xargs, grep over files.
+- [`tools/linux-tricks.md`](tools/linux-tricks.md): small Linux one-liners.
+
+## Misc
+- [`misc/misc-techniques.md`](misc/misc-techniques.md): Java deserialization (ysoserial), race conditions, upload bypass, interactive shell.
